@@ -28,7 +28,7 @@ SCHEDULE_TIME_CHECK="* */X * * * *"
 │    │    │    └────────── day of month (1 - 31)
 │    │    └─────────────── hour (0 - 23)
 │    └──────────────────── minute (0 - 59)
-└───────────────────────── second (0 - 59, OPTIONAL)
+└───────────────────────── second (0 - 59)
 ```
 
 More informations can be found at [node-schedule](https://github.com/node-schedule/node-schedule#cron-style-scheduling)
