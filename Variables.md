@@ -1,6 +1,8 @@
 All variables can be found here: [docker-github-reloader EnvHelper](https://github.com/FireboltCasters/docker-github-reloader/blob/master/src/ignoreCoverage/EnvHelper.ts)
 
-## Set and add Variables
+## Set and add variables
+
+More variables can be found in the other sections, depending on the topic.
 
 By setting or adding variables in ```docker-compose.yaml``` you can add new variables just like with the ```.env``` file.
 
