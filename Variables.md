@@ -12,3 +12,11 @@ By setting or adding variables in ```docker-compose.yaml``` you can add new vari
 * GIT_BRANCH: default: "main"
 * FOLDER_PATH_TO_GIT_REPO: default: ${FOLDER_PATH_TO_PROJECT}
 * FOLDER_PATH_TO_DOCKER_PROJECT: default: ${FOLDER_PATH_TO_PROJECT}
+
+## Git Repositories with no SSL
+
+If your git management system has no or an incorrect SSL certificate you can let Observatory ignore this by setting:
+
+```
+CUSTOM_COMMAND_PRE_COMMANDS="export GIT_SSL_NO_VERIFY=true"
+```
