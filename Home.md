@@ -6,6 +6,10 @@
 
 Everything about time scheduling can be found here.
 
+## [GitHub](https://github.com/FireboltCasters/Observatory/wiki/GitHub)
+
+Configurations for working with GitHub can be found here.
+
 ## [GitLab](https://github.com/FireboltCasters/Observatory/wiki/GitLab)
 
 Configurations for working with GitLab or other git based management systems can be found here.
