@@ -14,7 +14,7 @@ nano .env
 Run checks every X minutes
 
 ```
-SCHEDULE_TIME_CHECK="* */X * * * *"
+SCHEDULE_TIME_CHECK="0 */X * * * *"
 ```
 
 ## Cron-style Scheduling
