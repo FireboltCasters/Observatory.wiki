@@ -1,1 +1,1 @@
-Go back ## [Wiki](https://github.com/FireboltCasters/Observatory/wiki)
+Go back to [Wiki](https://github.com/FireboltCasters/Observatory/wiki)
