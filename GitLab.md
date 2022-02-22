@@ -23,3 +23,7 @@ GIT_AUTH_USERNAME=exampleusername
 GIT_AUTH_CREDENTIAL_FIELDNAME_USER="username"
 ```
 
+
+## No SSL certificate
+
+If you git server has no SSL certificate you can let Observatory ignore it: [Ignore No SSL](https://github.com/FireboltCasters/Observatory/wiki/Variables#git-repositories-with-no-ssl)
