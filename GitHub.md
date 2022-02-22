@@ -1,7 +1,7 @@
 # GitHub
 
 In order that Observatory can pull from the desired git repository which may be private configuration is always needed.
-Observatory will need informations about 3 topics (Client, Repository & Location). All configuration can be done in the ```.env``` file.
+Observatory will need informations about 3 topics ([Client](https://github.com/FireboltCasters/Observatory/wiki/GitHub#client), [Repository](https://github.com/FireboltCasters/Observatory/wiki/GitHub#repository) & [Location](https://github.com/FireboltCasters/Observatory/wiki/GitHub#location)). Optional you can change the [branch](https://github.com/FireboltCasters/Observatory/wiki/GitHub#branch).All configuration can be done in the ```.env``` file.
 
 ## Client
 
